@@ -1,0 +1,27 @@
+{
+    "title": "AI-Enhanced Google Maps Crawler Input",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "search_query": {
+            "title": "Search Query",
+            "type": "string",
+            "description": "e.g., \"restaurants\", \"plumbers\", \"boutiques\"",
+            "editor": "textfield"
+        },
+        "location": {
+            "title": "Location",
+            "type": "string",
+            "description": "e.g., \"New York City\", \"London\", \"Berlin\"",
+            "editor": "textfield"
+        },
+        "num_results": {
+            "title": "Number of Results",
+            "type": "integer",
+            "description": "Maximum number of businesses to process (default: 10)",
+            "editor": "number",
+            "default": 10
+        }
+    },
+    "required": ["search_query", "location"]
+}
